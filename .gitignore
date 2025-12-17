@@ -44,9 +44,3 @@ Thumbs.db
 # ---------------------------------
 .vite/
 frontend/.vite/
-
-ai-servers/
-ai-servers-alter/
-backend/
-deploy/
-docs/
